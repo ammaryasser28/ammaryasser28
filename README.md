@@ -1,28 +1,34 @@
 <a href="https://bnyasser.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://bnyasser.com/assets/github/banner-dark.svg">
-    <img alt="Bn Yasser, SOC Analyst. Documenting everything I learn in blue team, so others can learn it faster." src="https://bnyasser.com/assets/github/banner-light.svg" width="100%">
+    <img alt="Bn Yasser, SOC Analyst and Cybersecurity Instructor. One free place to learn SOC: roadmap, notes, hands-on labs and interview prep." src="https://bnyasser.com/assets/github/banner-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://bnyasser.com/"><img alt="Read the notes" src="https://img.shields.io/badge/Read%20the%20notes-bnyasser.com-2747c9?style=for-the-badge&logo=bookstack&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/bn-yasser-424bb4215/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Bn%20Yasser-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://bnyasser.com/"><img alt="Open the platform" src="https://img.shields.io/badge/Open%20the%20platform-bnyasser.com-2747c9?style=for-the-badge&logo=bookstack&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/bn-yasser/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Bn%20Yasser-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:amry02077@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-566476?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img alt="Notes" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fbnyasser.com%2Fdiagrams%2Fmeta.json&query=%24.notes&label=notes&color=2747c9&style=flat-square">
-  <img alt="Diagrams" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fbnyasser.com%2Fdiagrams%2Fmeta.json&query=%24.diagrams&label=diagrams&color=6a55e0&style=flat-square">
-  <img alt="Courses" src="https://img.shields.io/badge/courses-4-1c9466?style=flat-square">
-  <img alt="Updated" src="https://img.shields.io/github/last-commit/ammaryasser28/ammaryasser28.github.io?label=updated&color=c9641c&style=flat-square">
+  <a href="https://bnyasser.com/?roadmap"><img alt="Roadmap" src="https://img.shields.io/badge/Roadmap-zero%20to%20job--ready-2747c9?style=flat-square"></a>
+  <a href="https://bnyasser.com/?courses"><img alt="Courses" src="https://img.shields.io/badge/Courses-4-1c9466?style=flat-square"></a>
+  <a href="https://bnyasser.com/labs/"><img alt="Hands-on labs" src="https://img.shields.io/badge/Hands--on%20labs-step%20by%20step-6a55e0?style=flat-square"></a>
+  <a href="https://bnyasser.com/?interview"><img alt="Interview prep" src="https://img.shields.io/badge/Interview%20prep-mock%20interview-c9641c?style=flat-square"></a>
+  <img alt="Updated" src="https://img.shields.io/github/last-commit/ammaryasser28/ammaryasser28.github.io?label=updated&color=566476&style=flat-square">
 </p>
 
 ### 👋 About me
 
-I'm a **SOC Analyst**. I build hands-on SOC labs and write up everything I study, so it can be read again before an investigation or an interview.
+I'm a **SOC Analyst** and **Cybersecurity Instructor at Route Academy**, where I teach the SOC-track Cybersecurity Diploma and build its detection and response labs, mapped to MITRE ATT&CK.
 
-Everything lives on **[Blue Team Notes](https://bnyasser.com/)**: one place to search all the notes, follow each course as a map of its topics, read the diagrams, and keep track of what you have finished. The notes are written in Arabic (Egyptian dialect), with every technical term and command kept in English.
+I also built **[Blue Team Notes](https://bnyasser.com/)**, a free SOC learning platform that takes aspiring analysts from zero to job-ready in one place:
+
+- **Roadmap:** one guided path (four courses in order, a hands-on labs module, then interview practice), with a "Where should I start?" check and progress tracking.
+- **Learn:** study notes for every course, in Arabic with English terms or in English only, with interactive diagrams and search.
+- **Practise:** step-by-step hands-on labs, each built first in my home SOC lab (Attack, Detect, Mitigate).
+- **Prepare:** SOC interview questions with model answers and a timed mock-interview mode.
 
 ### 📚 Courses, in reading order
 
@@ -48,6 +54,7 @@ Everything lives on **[Blue Team Notes](https://bnyasser.com/)**: one place to s
 
 <p>
   <img alt="Splunk" src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white">
+  <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-3595F9?style=flat-square">
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white">
   <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&logo=windows&logoColor=white">
   <img alt="Windows Event Logs" src="https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=flat-square&logo=windows&logoColor=white">
