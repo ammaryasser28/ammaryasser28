@@ -23,7 +23,7 @@
 
 I'm a **SOC Analyst** and **Cybersecurity Instructor at Route Academy**, where I teach the SOC-track Cybersecurity Diploma and build its detection and response labs, mapped to MITRE ATT&CK.
 
-I also built **[Blue Team Notes](https://bnyasser.com/)**, a free SOC learning platform that takes aspiring analysts from zero to job-ready in one place:
+I also built **[bnyasser.com](https://bnyasser.com/)**, a free SOC learning platform (*From Zero to SOC Analyst*) that takes aspiring analysts from zero to job-ready in one place:
 
 - **Roadmap:** one guided path (four courses in order, a hands-on labs module, then interview practice), with a "Where should I start?" check and progress tracking.
 - **Learn:** study notes for every course, in Arabic with English terms or in English only, with interactive diagrams and search.
